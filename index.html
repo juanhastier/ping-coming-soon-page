@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Ping coming soon page</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <script src="https://kit.fontawesome.com/645f65e13c.js" crossorigin="anonymous"></script>
+
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="subscribe">
+    <header class="subscribe__header">
+      <img src="./images/logo.svg" alt="Ping" class="logo">
+      <h1 class="subscribe__title">We are launching <span class="highlight">soon!</span></h1>
+    </header>
+    <section class="notify">
+      <h2 class="notify__title">Subscribe and get notified</h2>
+      <form class="form" novalidate>
+        <div class="form__field">
+          <label for="email" class="sr-only">Your email address</label>
+          <input type="email" name="email" id="email" placeholder="Your email address..." class="form__input" aria-invalid="false" aria-describedby="error">
+          <span id="error" class="form__error" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="form__button">Notify Me</button>
+      </form>
+      <img src="./images/illustration-dashboard.png" alt="" role="presentation" aria-hidden="true" class="notify__image">
+    </section>
+    <footer class="footer">
+      <ul class="social">
+        <li class="social__item">
+          <a href="#" class="social__link" aria-label="Visit our Facebook page">
+            <i class="fa-brands fa-facebook-f" role="presentation" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" class="social__link" aria-label="Visit our Twitter page">
+            <i class="fa-brands fa-twitter" role="presentation" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" class="social__link" aria-label="Visit our Instagram page">
+            <i class="fa-brands fa-instagram" role="presentation" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+      <small class="copyright">&copy; Copyright Ping. All rights reserved.</small>
+    </footer>
+  </main>
+</body>
+</html>
